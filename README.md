@@ -21,7 +21,7 @@ Proyek Tugas Akhir Computer Vision (**Kelompok 5**) menggunakan pendekatan **Mac
 
 ## Dataset
 Proyek ini menggunakan **Oily, Dry and Normal Skin Types Dataset** (Kaggle) yang terbagi menjadi data `train`, `valid`, dan `test` untuk masing-masing kelas (`dry`, `normal`, `oily`).
-- **Link Dataset (Google Drive):** [Unduh Dataset]([https://drive.google.com/drive/folders/17-stPUb-1UvEvOaoIZkjixsFWwRdn2Yq](https://drive.google.com/drive/folders/17-stPUb-1UvEvOaolZkjixsFWwRdn2Yq?usp=sharing))
+- **Link Dataset (Google Drive):** [Unduh Dataset]([https://drive.google.com/drive/folders/17-stPUb-1UvEvOaoIZkjixsFWwRdn2Yq](https://drive.google.com/drive/folders/17-stPUb-1UvEvOaolZkjixsFWwRdn2Yq?usp=sharing)
 
 ## Cara Menjalankan
 1. **Via Google Colab (Direkomendasikan):**
