@@ -1,0 +1,4 @@
+Model,Akurasi Valid,Akurasi Test,F1-macro Test
+SVM,0.4275,0.4104,0.3913
+Random Forest,0.3931,0.4254,0.3267
+KNN,0.3931,0.3806,0.372
