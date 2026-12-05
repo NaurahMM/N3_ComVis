@@ -1,0 +1,8 @@
+numpy
+pandas
+opencv-python-headless
+matplotlib
+seaborn
+scikit-image
+scikit-learn
+joblib
